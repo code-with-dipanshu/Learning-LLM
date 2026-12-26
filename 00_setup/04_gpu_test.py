@@ -32,3 +32,4 @@ print("GPU is", round(cpu_time / gpu_time, 1), "times faster")
 one_table = size * size * 4 / 1024**2
 print("one table MB:", round(one_table, 1))
 print("GPU used MB :", round(torch.cuda.memory_allocated() / 1024**2, 1))
+
