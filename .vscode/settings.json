@@ -1,0 +1,7 @@
+{
+    "terminal.integrated.env.windows": {
+        "TEMP": "E:\\pip_tmp",
+        "TMP": "E:\\pip_tmp",
+        "PIP_CACHE_DIR": "E:\\pip_cache"
+    }
+}
